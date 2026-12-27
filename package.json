@@ -2,14 +2,14 @@
   "name": "tomato-live",
   "version": "1.0.0",
   "private": true,
-  "main": "src/server.js",
+  "main": "server.js",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/server.js",
-    "test": "node --test --test-concurrency=1 --test-force-exit test/flow.test.js",
-    "simulate": "node scripts/simulate.js"
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1 --test-force-exit flow.test.js",
+    "simulate": "node simulate.js"
   },
   "dependencies": {
     "express": "^4.22.3",
